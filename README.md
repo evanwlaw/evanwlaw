@@ -1,79 +1,33 @@
-<!-- Header -->
-# Hi there 👋, I'm Evan Law
+# Hi, I’m Evan Law
 
-💡 **Full-Stack Developer | Blockchain and AI Enthusiast**  
-MCIT student at UPenn, exploring blockchain, internet systems, and AI.
+**Software Engineer · MAS-CS (formerly MCIT) graduate, University of Pennsylvania**
 
-<!-- About Me -->
-# About Me
+I enjoy working across the stack, with a particular interest in distributed systems and blockchain.
 
-  - 📫 How to reach me **evanlaw.el@gmail.com**
-  - 🌐 Learn more about me: [www.evanlaw.dev](https://www.evanlaw.dev)
-  - 🤝 Connect with me: <a href="https://www.linkedin.com/in/evanlaw/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="14" style="vertical-align:middle;" /></a>
-  - 🌱 I’m currently learning NeoVim, Astro, Rust, and Go
-  - ⚡ Fun fact: I trained in classical ballet for 12 years.
-  <!--- 🔭 I’m currently working on an Algorithm Visualizer -->
+- 💼 **Open to** full-time software engineering roles
+- 🔭 **Currently exploring** AI-native development workflows and developer tooling
+- ⚡ **Fun fact** — I trained in classical ballet for 12 years.
 
-<!-- Projects -->
-# Projects
+[![Portfolio — evanlaw.dev](https://img.shields.io/badge/Portfolio%20%C2%B7%20evanlaw.dev-1B2C42?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiM4QkY0REMiIHN0cm9rZS13aWR0aD0iMiI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAuNiIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNC42IiByeT0iMTAuNiIvPjxwYXRoIGQ9Ik0xLjUgMTJoMjEiLz48L2c%2BPC9zdmc%2B)](https://www.evanlaw.dev/ "Visit Evan Law’s portfolio")
+[![LinkedIn — evanlaw](https://img.shields.io/badge/LinkedIn%20%C2%B7%20evanlaw-1B2C42?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cGF0aCBmaWxsPSIjOEJGNERDIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yIDBoMjBxMiAwIDIgMnYyMHEwIDItMiAySDJxLTIgMC0yLTJWMnEwLTIgMi0yWk0zLjYgOWgzLjV2MTEuNUgzLjZaTTUuMzUgMy4zYTIuMDUgMi4wNSAwIDEgMCAwIDQuMSAyLjA1IDIuMDUgMCAxIDAgMC00LjFaTTkuNCA5aDMuNHYxLjU1QzE0LjYgNy42IDIwLjYgNy43IDIwLjYgMTR2Ni41SDE3di02LjFjMC0zLjQtNC0zLjI1LTQgLjJ2NS45SDkuNFoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/evanlaw/ "Connect with Evan Law on LinkedIn")
+[![Email — evanlaw.el@gmail.com](https://img.shields.io/badge/Email%20%C2%B7%20evanlaw.el%40gmail.com-1B2C42?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiM4QkY0REMiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIxLjQiIHk9IjQiIHdpZHRoPSIyMS4yIiBoZWlnaHQ9IjE2IiByeD0iMi4zIi8%2BPHBhdGggZD0ibTIgNS41IDEwIDcuOCAxMC03LjgiLz48L2c%2BPC9zdmc%2B)](mailto:evanlaw.el@gmail.com "Email evanlaw.el@gmail.com")
 
-### AskSauron  
-A distributed search engine built in Java for crawling, indexing, ranking, and retrieval. The system is powered by a custom key-value store and **Flame**, a distributed processing framework built from scratch in Java and modeled after Apache Spark, and processed **1M+ crawled pages** into an indexed corpus of **~520K validated documents** on **AWS EC2**. 
+## Featured projects
 
-[Read the full project write-up](https://www.evanlaw.dev/projects/asksauron/)
-<div align="center">
-  <picture>
-    <img src="https://github.com/user-attachments/assets/d25a43ea-d395-4326-9e90-cc7b7c6d7f98" alt="AskSauron Demo" width="500" />
-  </picture>
-  <br/>
-  <sub>AskSauron Demo</sub>
-</div>
+| Project | Demo |
+| :--- | :---: |
+| **AskSauron** · Distributed search engine<br><br>Our team turned **1M+ crawl records** into **484,280 searchable documents** on one EC2 instance.<br>I implemented TF-IDF ranking, phrase search, and query caching.<br><br>**Stack:** Java · AWS EC2 · Flame<br>Flame is a distributed processing framework built from scratch in Java and modeled after Apache Spark.<br>[Project write-up](https://www.evanlaw.dev/projects/asksauron/) | <a href="./AskSauron_spellcheck.gif?raw=true" title="Open AskSauron Demo at full size"><picture><img src="./AskSauron_spellcheck.gif" alt="AskSauron Demo" width="740" /></picture></a> |
+| **FlowMinder** · Shared agenda and timer for Zoom<br><br>Hosts can edit the agenda while everyone follows the same timer in Zoom.<br>I built the scheduling flow, host controls, and read-only participant view.<br><br>**Stack:** TypeScript · Next.js · Express · Socket.IO · PostgreSQL<br>[Project write-up](https://www.evanlaw.dev/projects/flowminder/) · [Source code](https://github.com/evanlaw-dev/flowminder-app) | <a href="./flowminder_demo.gif?raw=true" title="Open FlowMinder Demo at full size"><picture><img src="./flowminder_demo.gif" alt="FlowMinder Demo" width="740" /></picture></a> |
 
-### FlowMinder  
-A full-stack real-time Zoom app built to keep meetings structured, visible, and on schedule. Built with **Next.js, TypeScript, Express, Socket.IO, Supabase PostgreSQL, Zoom OAuth, and the Zoom App SDK**, it supports shared agendas, live timer sync, role-based permissions, and real-time participant updates inside Zoom.
+## Tech stack
 
-[Read the full project write-up](https://www.evanlaw.dev/projects/flowminder/)
-<div align="center">
-  <picture>
-    <img src="https://github.com/user-attachments/assets/3ad609f8-32d2-44ac-85bd-0d492bdf8a51" alt="FlowMinder Demo" width="500"/>
-  </picture>
-  <br/>
-  <sub>FlowMinder Demo</sub>
-</div>
+<strong><samp>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Languages:&nbsp;</samp></strong> <img align="absmiddle" alt="Java" src="https://img.shields.io/badge/Java-1B2C42?style=flat-square&amp;logo=openjdk&amp;logoColor=FFA678" /> <img align="absmiddle" alt="Python" src="https://img.shields.io/badge/Python-1B2C42?style=flat-square&amp;logo=python&amp;logoColor=FFDA61" /> <img align="absmiddle" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1B2C42?style=flat-square&amp;logo=javascript&amp;logoColor=FBE462" /> <img align="absmiddle" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1B2C42?style=flat-square&amp;logo=typescript&amp;logoColor=69B6FF" /> <img align="absmiddle" alt="C" src="https://img.shields.io/badge/C-1B2C42?style=flat-square&amp;logo=c&amp;logoColor=A7C8F7" /> <img align="absmiddle" alt="C++" src="https://img.shields.io/badge/C%2B%2B-1B2C42?style=flat-square&amp;logo=cplusplus&amp;logoColor=80B4FF" /> <img align="absmiddle" alt="Solidity" src="https://img.shields.io/badge/Solidity-1B2C42?style=flat-square&amp;logo=solidity&amp;logoColor=D9D7F7" /><br>
+<strong><samp>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Web:&nbsp;</samp></strong> <img align="absmiddle" alt="React" src="https://img.shields.io/badge/React-1B2C42?style=flat-square&amp;logo=react&amp;logoColor=62DDFB" /> <img align="absmiddle" alt="Next.js" src="https://img.shields.io/badge/Next.js-1B2C42?style=flat-square&amp;logo=nextdotjs&amp;logoColor=FFFFFF" /> <img align="absmiddle" alt="Node.js" src="https://img.shields.io/badge/Node.js-1B2C42?style=flat-square&amp;logo=nodedotjs&amp;logoColor=97DD80" /> <img align="absmiddle" alt="Express" src="https://img.shields.io/badge/Express-1B2C42?style=flat-square&amp;logo=express&amp;logoColor=D7DFF1" /> <img align="absmiddle" alt="Socket.IO" src="https://img.shields.io/badge/Socket.IO-1B2C42?style=flat-square&amp;logo=socketdotio&amp;logoColor=F5FAFF" /> <img align="absmiddle" alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-1B2C42?style=flat-square&amp;logo=tailwindcss&amp;logoColor=4FDDF4" /><br>
+<strong><samp>&nbsp;Databases&nbsp;&amp;&nbsp;Cloud:&nbsp;</samp></strong> <img align="absmiddle" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1B2C42?style=flat-square&amp;logo=postgresql&amp;logoColor=96C8F9" /> <img align="absmiddle" alt="Supabase" src="https://img.shields.io/badge/Supabase-1B2C42?style=flat-square&amp;logo=supabase&amp;logoColor=5CE9AE" /> <img align="absmiddle" alt="AWS EC2" src="https://img.shields.io/badge/AWS%20EC2-1B2C42?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cGF0aCBzdHJva2U9IiNGRkI2NUQiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIgZD0iTTQgNGgxNnYxNkg0ek04IDhoOHY4SDh6TTggMXYzbTQtM3YzbTQtM3YzTTggMjB2M200LTN2M200LTN2M00xIDhoM20tMyA0aDNtLTMgNGgzTTIwIDhoM20tMyA0aDNtLTMgNGgzIi8%2BPC9zdmc%2B" /> <img align="absmiddle" alt="Vercel" src="https://img.shields.io/badge/Vercel-1B2C42?style=flat-square&amp;logo=vercel&amp;logoColor=FFFFFF" /><br>
+<strong><samp>ML&nbsp;&amp;&nbsp;Data&nbsp;Analysis:&nbsp;</samp></strong> <img align="absmiddle" alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-1B2C42?style=flat-square&amp;logo=scikitlearn&amp;logoColor=FFB668" /> <img align="absmiddle" alt="pandas" src="https://img.shields.io/badge/pandas-1B2C42?style=flat-square&amp;logo=pandas&amp;logoColor=F5B3F7" /> <img align="absmiddle" alt="NumPy" src="https://img.shields.io/badge/NumPy-1B2C42?style=flat-square&amp;logo=numpy&amp;logoColor=7BDAF9" /> <img align="absmiddle" alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-1B2C42?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cGF0aCBzdHJva2U9IiNCQkQxRjUiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIgZD0iTTMgMnYxOWgxOSIvPjxwYXRoIHN0cm9rZT0iIzczRTREMSIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik01IDE2bDUtNyA0IDQgNy05Ii8%2BPC9zdmc%2B" /><br>
+<strong><samp>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Exploring:&nbsp;</samp></strong> <img align="absmiddle" alt="Rust" src="https://img.shields.io/badge/Rust-1B2C42?style=flat-square&amp;logo=rust&amp;logoColor=FFAE86" /> <img align="absmiddle" alt="Go" src="https://img.shields.io/badge/Go-1B2C42?style=flat-square&amp;logo=go&amp;logoColor=51D6F4" /> <img align="absmiddle" alt="Neovim" src="https://img.shields.io/badge/Neovim-1B2C42?style=flat-square&amp;logo=neovim&amp;logoColor=ABDE7C" />
 
-<!-- Languages and Tools -->
-## Languages and Tools:
-[![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org/) 
-[![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://cplusplus.com/)
-[![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)](https://en.cppreference.com/w/c)
-[![Solidity](https://img.shields.io/badge/Solidity-e6e6e6?style=for-the-badge&logo=solidity&logoColor=black)](https://soliditylang.org/)
+## GitHub stats
 
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
-[![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)](https://matplotlib.org/)  
-
-[![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://react.dev/)
-[![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![ExpressJS](https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-[![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-
-<!-- GitHub Stats -->
-  <!-- ![Top Langs](https://github-readme-stats-nu-one-41.vercel.app/api/top-langs/?username=evanwlaw&layout=compact&theme=vision-friendly-dark) -->
-  ![Top Langs](https://github-readme-stats-nu-one-41.vercel.app/api/top-langs/?username=evanwlaw&layout=compact&theme=vision-friendly-dark&exclude_repo=EAS5830-assignment)
-  ![Evan's GitHub stats](https://github-readme-stats-nu-one-41.vercel.app/api?username=evanwlaw&show_icons=true&theme=vision-friendly-dark&hide_rank=true&hide=stars)
-
-<!--
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Evan’s GitHub stats](https://github-readme-stats-nu-one-41.vercel.app/api?username=evanwlaw&show_icons=true&theme=vision-friendly-dark&hide_rank=true&hide=stars)
+![Most used languages across Evan’s repositories](https://github-readme-stats-nu-one-41.vercel.app/api/top-langs/?username=evanwlaw&layout=compact&theme=vision-friendly-dark&exclude_repo=EAS5830-assignment)
